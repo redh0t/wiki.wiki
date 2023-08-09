@@ -1,3 +1,8 @@
+`<p align="center">
+![](https://i.postimg.cc/pd2H55t6/logo.png)
+</p>`
+
+
 ¡Bienvenidos al increíble mundo de nuestro servidor de Minecraft! Aquí, la aventura nunca se detiene y la emoción está siempre a la vuelta de cada esquina. Prepárate para sumergirte en un universo lleno de posibilidades infinitas, donde la exploración de mapas, la lucha contra feroces mobs y la colección de items personalizados son solo el comienzo de tu épica travesía.
 
 
