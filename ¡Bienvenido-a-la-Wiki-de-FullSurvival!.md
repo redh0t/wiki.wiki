@@ -13,8 +13,8 @@ Adéntrate en vastos territorios inexplorados que aguardan tu valentía y curios
 
 Pero ten cuidado, ¡porque no estarás solo en esta aventura! Las oscuras criaturas, conocidas como mobs, acechan en las sombras, ansiosas por poner a prueba tu valía. Enfréntate a enemigos de todo tipo, desde los temibles creepers hasta los astutos esqueletos, y demuestra tu destreza en combate. Reúne a tus amigos y formen un equipo para enfrentar desafíos aún mayores, y juntos, conquisten la amenaza de las hordas enemigas.
 
-`<p align="center">`
+`<p align="center">
 ![](https://i.postimg.cc/vZXQztXs/red.png)
-`</p>`
+</p>`
 
 [Segunda página!](https://github.com/redh0t/wiki/wiki/Otra-p%C3%A1gina)
