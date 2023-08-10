@@ -13,6 +13,9 @@ Y repetirlo las veces que necesites hasta encontrar un terreno libre o que te gu
 ## Crafteo de Piedra Protectora
 
 Puedes craftearla con los siguientes materiales:
+`<center>
+![](https://i.postimg.cc/7hXfRkPX/2023-08-09-22-36-01.png)
+</center>`
 
 ## Los siguientes comandos están disponibles para controlar tu zona protegida
 
