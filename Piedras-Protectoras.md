@@ -1,7 +1,6 @@
 ## Una zona para ti
 
-Lo primero que necesitas es encontrar una zona para colocar tu piedra protectora, si eres un usuario nuevo recibirás una para que puedas empezar.
-Las piedras protectoras son de 30x30 y todo de arriba a abajo.
+Lo primero que necesitas es encontrar una zona para colocar tu piedra protectora, si eres un usuario nuevo recibirás una para que puedas empezar, las piedras protectoras son de **30x30 y todo de arriba a abajo**.
 
 Para encontrar una zona libre puedes usar el comando:
 
