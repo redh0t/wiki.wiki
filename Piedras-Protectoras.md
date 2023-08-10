@@ -21,7 +21,7 @@ Puedes craftearla con los siguientes materiales:
 
 Para agregar a alguien a tu terreno y que tenga permitido colocar y rompes bloques:
 
-/ps add nombreAmigo
+`/ps add nombreAmigo`
 
 Para quitarle los permisos a alguien en tu terreno:
 
