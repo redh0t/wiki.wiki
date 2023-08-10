@@ -33,3 +33,11 @@ Habilitar el PVP en tu terreno (Vip)
 Deshabilitar el PVP en tu terreno (Vip)
 
 `/ps flag pvp deny`
+
+Modificar el mensaje al entrar a tu terreno (Vip):
+
+`/ps flag greeting Hola`
+
+Modificar el mensaje al salir de tu terreno (Vip):
+
+`/ps flag farewell adios`
