@@ -42,3 +42,13 @@ Modificar el mensaje al entrar a tu terreno (Vip):
 Modificar el mensaje al salir de tu terreno (Vip):
 
 `/ps flag farewell adios`
+
+## Protección de Cofres
+
+Para proteger los cofres, solo tienes que darle click derecho con un cartel en la mano al cofre que quieres proteger, sin shift y sin escribir nada.
+
+Y para darle permisos a un amigo en un cofre tienes que:
+1. Darle click derecho en el cartel del cofre que quieras dar permisos
+2. Usar el siguiente comando en esta forma:
+`/lock 3 nombreAmigo`
+3. Si quieres eliminar el permiso de un amigo cambia el nombre o vuelve a colocar el cartel
