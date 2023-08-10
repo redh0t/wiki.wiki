@@ -6,7 +6,7 @@ Para encontrar una zona libre puedes usar el comando:
 
 Y repetirlo las veces que necesites hasta encontrar un terreno libre o que te guste.
 
-# Los siguientes comandos están disponibles para controlar tu zona protegida
+## Los siguientes comandos están disponibles para controlar tu zona protegida
 
 Para agregar a alguien a tu terreno y que tenga permitido colocar y rompes bloques:
 /ps add nombreAmigo
