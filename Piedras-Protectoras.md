@@ -1,6 +1,7 @@
 ## Una zona para ti
 
 Lo primero que necesitas es encontrar una zona para colocar tu piedra protectora, si eres un usuario nuevo recibirás una para que puedas empezar.
+Las piedras protectoras son de 30x30 y todo de arriba a abajo.
 
 Para encontrar una zona libre puedes usar el comando:
 
@@ -9,6 +10,10 @@ Para encontrar una zona libre puedes usar el comando:
 Y repetirlo las veces que necesites hasta encontrar un terreno libre o que te guste, luego solo tienes que colocar tu piedra protectora para que la zona sea tuya, además no olvides colocar tu:
 
 `/sethome casa`
+
+## Crafteo de Piedra Protectora
+
+Puedes craftearla con los siguientes materiales:
 
 ## Los siguientes comandos están disponibles para controlar tu zona protegida
 
