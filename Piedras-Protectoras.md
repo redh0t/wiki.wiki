@@ -52,3 +52,4 @@ Y para darle permisos a un amigo en un cofre tienes que:
 2. Usar el siguiente comando en esta forma:
 `/lock 3 nombreAmigo`
 3. Si quieres eliminar el permiso de un amigo cambia el nombre o vuelve a colocar el cartel
+![](https://i.postimg.cc/C5ffztw4/image.png)
