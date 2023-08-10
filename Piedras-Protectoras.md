@@ -1,3 +1,11 @@
+Lo primero que necesitas es encontrar una zona para colocar tu piedra protectora, si eres un usuario nuevo recibirás una para que puedas empezar.
+
+Para encontrar una zona libre puedes usar el comando:
+
+`/warp terreno`
+
+Y repetirlo las veces que necesites hasta encontrar un terreno libre o que te guste.
+
 Los siguientes comandos están disponibles para controlar tu zona protegida
 
 Para agregar a alguien a tu terreno y que tenga permitido colocar y rompes bloques:
