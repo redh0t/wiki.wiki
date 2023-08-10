@@ -1,10 +1,14 @@
+## Una zona para ti
+
 Lo primero que necesitas es encontrar una zona para colocar tu piedra protectora, si eres un usuario nuevo recibirás una para que puedas empezar.
 
 Para encontrar una zona libre puedes usar el comando:
 
 `/warp terreno`
 
-Y repetirlo las veces que necesites hasta encontrar un terreno libre o que te guste.
+Y repetirlo las veces que necesites hasta encontrar un terreno libre o que te guste, luego solo tienes que colocar tu piedra protectora para que la zona sea tuya, además no olvides colocar tu:
+
+`/sethome casa`
 
 ## Los siguientes comandos están disponibles para controlar tu zona protegida
 
