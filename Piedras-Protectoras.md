@@ -20,6 +20,7 @@ Puedes craftearla con los siguientes materiales:
 ## Los siguientes comandos están disponibles para controlar tu zona protegida
 
 Para agregar a alguien a tu terreno y que tenga permitido colocar y rompes bloques:
+
 /ps add nombreAmigo
 
 Para quitarle los permisos a alguien en tu terreno:
