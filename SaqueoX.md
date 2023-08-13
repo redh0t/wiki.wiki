@@ -33,6 +33,11 @@ Es una modalidad basada en Saqueo con las siguientes variaciones:
 
 ![image](https://github.com/redh0t/wiki/assets/104175774/1f344e7a-4dba-4c34-b61e-59a4ae7a5af4)
 
+* Y para hacer las variaciones necesitas colocar 4 funkos y la espada legendaria en este orden:
+
+![image](https://github.com/redh0t/wiki/assets/104175774/518e6e2c-f291-4cbc-82fd-231ccb4ea1a4)
+
+Y usar el comando **/variacion**
 
 # Bosses
 * Los Bosses son mobs que tendrás que eliminar como requisito para subir de nivel
