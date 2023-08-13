@@ -53,3 +53,4 @@ Y usar el comando **/variacion**
 ![image](https://github.com/redh0t/wiki/assets/104175774/21fc3459-ead1-40fa-97c1-47907d5284c2)
 
 
+...Esta guía aún no está terminada pero tiene la información necesaria para ya ser entendida :)
