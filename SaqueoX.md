@@ -29,7 +29,7 @@ Es una modalidad basada en Saqueo con las siguientes variaciones:
 
 ![image](https://github.com/redh0t/wiki/assets/104175774/bb6728ea-c8b5-4fa3-a45e-f251a85c3bb9)
 
-* Podrás reconocer las espadas con VARIACION mirando el lore
+* Podrás reconocer las espadas con VARIACION mirando el lore "_variacion 1/4_"
 
 ![image](https://github.com/redh0t/wiki/assets/104175774/1f344e7a-4dba-4c34-b61e-59a4ae7a5af4)
 
