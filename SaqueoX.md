@@ -24,7 +24,7 @@ Es una modalidad basada en Saqueo con las siguientes variaciones:
 
 * Estos funkos te servirán para hacer las VARIACIONES de espadas Legendarias.
 
-# VARAIACIONES
+# VARIACIONES
 * Este comando te permite hacer la VARIACION de algunas legendarias que se encuentran en los tesoros de SaqueoX
 
 ![image](https://github.com/redh0t/wiki/assets/104175774/bb6728ea-c8b5-4fa3-a45e-f251a85c3bb9)
