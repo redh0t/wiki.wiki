@@ -14,7 +14,7 @@ Es una modalidad basada en Saqueo con las siguientes variaciones:
 * Conforme accedas a las siguientes zonas, los mobs harán mucho  más daño y tendrán más efectos a su favor.
 * Los tesoros son reutilizables, lo que quiere decir que siempre habrá tesoros para todos sin importar la hora a la que entres al servidor.
 
-# /tareas
+# TAREAS
 * Las tareas son requisitos para subir de nivel en SaqueoX, tienes que realizarlas en el nivel que quieres realizarlas.
 * Puedes ver las tareas con el siguiente comando /tareas
 * Las tareas se pueden farmear 1 vez por semana.
@@ -24,7 +24,7 @@ Es una modalidad basada en Saqueo con las siguientes variaciones:
 
 * Estos funkos te servirán para hacer las VARIACIONES de espadas Legendarias.
 
-# /variaciones
+# VARAIACIONES
 * Este comando te permite hacer la VARIACION de algunas legendarias que se encuentran en los tesoros de SaqueoX
 
 ![image](https://github.com/redh0t/wiki/assets/104175774/bb6728ea-c8b5-4fa3-a45e-f251a85c3bb9)
@@ -39,7 +39,7 @@ Es una modalidad basada en Saqueo con las siguientes variaciones:
 
 Y usar el comando **/variacion**
 
-# Bosses
+# BOSSES
 * Los Bosses son mobs que tendrás que eliminar como requisito para subir de nivel
 
 ![image](https://github.com/redh0t/wiki/assets/104175774/0a3130f7-8b50-4bfc-9939-203b45700bbf)
